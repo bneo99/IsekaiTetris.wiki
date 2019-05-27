@@ -1,5 +1,7 @@
 Welcome to the IsekaiTetris wiki!
 
+![title](https://user-images.githubusercontent.com/49466802/58426237-81c06a00-80ce-11e9-8220-8421710e95d2.png)
+
 ## Product Backlog
 =============================================================
 * Main menu screen
